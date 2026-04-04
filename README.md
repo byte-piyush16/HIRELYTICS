@@ -5,7 +5,7 @@ A comprehensive HR analytics platform powered by machine learning to optimize hi
 ## Features
 
 ### 🎯 Application Volume Prediction
-- Predict expected job applications using ML models
+- Predict expected job applications using ML models 
 - Input job parameters (title, skills, salary, etc.)
 - Get categorized predictions (Low/Medium/High)
 - Understand hiring difficulty
